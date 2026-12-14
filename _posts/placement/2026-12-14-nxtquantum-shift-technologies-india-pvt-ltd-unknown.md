@@ -1,7 +1,7 @@
 ---
 title: NxtQuantum Shift Technologies India Pvt. Ltd.
 author: Unknown
-date: 2026-12-14 21:42:09 +0800
+date: 2026-12-14 21:42:48 +0800
 categories:
 - PlacementReview
 tags:
