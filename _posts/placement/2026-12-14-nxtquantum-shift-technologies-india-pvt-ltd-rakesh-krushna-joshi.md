@@ -1,7 +1,7 @@
 ---
 title: NxtQuantum Shift Technologies India Pvt. Ltd.
-author: Unknown
-date: 2026-12-14 21:42:48 +0800
+author: Rakesh Krushna Joshi
+date: 2026-12-14 21:52:14 +0800
 categories:
 - PlacementReview
 tags:
@@ -23,7 +23,7 @@ auto_generated: true
 <div class="review-grid">
 <div class="review-field">
   <span class="review-label">👤 Student</span>
-  <span class="review-value">Unknown</span>
+  <span class="review-value">Rakesh Krushna Joshi</span>
 </div><div class="review-field">
   <span class="review-label">📅 Placement Year</span>
   <span class="review-value">2026</span>
